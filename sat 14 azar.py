@@ -32,3 +32,4 @@ for question , option , correct in question :
     time.sleep(1)
     
 print('your score :',points)
+print('well done')
